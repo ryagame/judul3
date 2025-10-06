@@ -1,0 +1,24 @@
+#include <iostream>
+#include <string>
+using namespace std;
+
+int main() {
+    string kontak[] = {"Citra", "Farel" ,"Budi", "Eka", "Ayu", "Dian"};
+    int n = 6;
+    string cari;
+    bool ketemu = false;
+
+    cout << "Masukkan nama yang ingin dicari: ";
+    cin >> cari;
+
+    for(int i = 0; i < n; i++) {
+        if(kontak[i] == cari) {
+            cout << "Nama ditemukan pada kontak ke-" << i+1 << endl;
+            ketemu = true;
+            break;
+        }
+    }
+
+    if(!ketemu) cout << "Nama tidak ditemukan." << endl;
+    return 0;
+}
